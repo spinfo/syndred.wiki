@@ -1,1 +1,1 @@
-The ABNF Parser is an implementation of the [APG Parser](https://github.com/ldthomas/apg-java) 
+The ABNF Parser is an implementation of the [APG Parser](https://github.com/ldthomas/apg-java), programmed by [Lowell D. Thomas](https://github.com/ldthomas)
