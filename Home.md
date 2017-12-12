@@ -1,1 +1,3 @@
-Welcome to the syndred wiki!
+# About Syndred
+
+Phonological Database of IE Languages
